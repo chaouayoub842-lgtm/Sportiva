@@ -48,6 +48,7 @@ main section span .buttons{
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: -6px;
 }
 
 main section span .buttons button{
@@ -249,7 +250,6 @@ table .match1 .image-right img{
 /*match2*/
 main section .table .saturday
 table .match2{
-    background-color: rgb(229, 224, 224);
     border-bottom: 1px solid rgb(128, 125, 125);
     transition: all ease 1s;
 }
@@ -323,7 +323,6 @@ table .match3 td span p{
 /*match4*/
 main section .table .saturday
 table .match4{
-    background-color: rgb(229, 224, 224);
     border-bottom: 1px solid rgb(128, 125, 125);
     transition: all ease 1s;
 }
@@ -398,7 +397,6 @@ table .match5 td span p{
 /*match6*/
 main section .table .saturday
 table .match6{
-    background-color: rgb(229, 224, 224);
     border-bottom: 1px solid rgb(128, 125, 125);
     transition: all ease 1s;
 }
@@ -503,7 +501,6 @@ table .match1 td span p{
 /*match2*/
 main section .table .sunday
 table .match2{
-    background-color: rgb(229, 224, 224);
     border-bottom: 1px solid rgb(128, 125, 125);
     transition: all ease 1s;
 }
