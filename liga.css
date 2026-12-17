@@ -1,0 +1,545 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+
+/*main*/
+main nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 5%;
+}
+
+main nav span img{
+    width: 55px;
+    height: 59px;
+    margin-top: 10px;
+}
+
+main nav span a button{
+    width: 120px;
+    height: 30px;
+    border: 1px solid #123d32;
+    border-radius: 10px;
+    color: #123d32;
+    background-color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all ease 1s;
+}
+
+main nav span a button:hover{
+    color: white;
+    background-color: #123d32;
+    border: 0;
+} 
+
+
+/*header*/
+header section span img{
+    width: 100%;
+}
+
+header section span .buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -6px;
+}
+
+header section span .buttons button{
+    width: 50%;
+    height: 35px;
+    font-size: 20px;
+    font-weight: 600;
+    border: 0;
+    color: white;
+}
+
+header section span .buttons .fixtures{
+    background-color: #7a0830;
+    transition: all ease 1s;
+}
+
+header section span .buttons .fixtures:hover{
+    background-color: white;
+    color: #7a0830;
+}
+
+header section span .buttons .standings{
+    background-color: #bd1e56;
+    transition: all ease 1s;
+}
+
+header section span .buttons .standings:hover{
+    background-color: white;
+    color: #bd1e56;
+}
+
+header section span .match-week .title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    width: 100%;
+    height: 35px;
+}
+
+header section span .match-week .title p{
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 140px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+header section .match-week .title p img{
+    width: 25px;
+    height: 25px;
+}
+
+header section .table .day{
+    display: grid;
+    height: 35px;
+    background-color: #123d32;
+    color: white;
+}
+
+header section .table .day p{
+    margin: auto;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+
+/*friday*/
+/*match1*/
+header section .table .friday
+table .match1 td .club-left{
+    margin-left: 20%;
+    font-weight: 600;
+}
+
+header section .table .friday
+table .match1 td .club-right{
+    margin-left: 15%;
+    font-weight: 600;
+}
+
+header section .table .friday
+table img{
+    width: 25px;
+    display: flex;
+    align-items: center;
+}
+
+header section .table .friday
+table .image-left{
+    margin-left: 20%;
+}
+
+header section .table .friday
+table .image-left img{
+    height: 27px;
+}
+
+header section .table .friday
+table .image-right{
+    float: right;
+    margin-right: 10%;
+}
+
+header section .table .friday
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+header section .table .friday
+table .match1 td{
+    width: 14%;
+    height: 40px;
+}
+
+header section .table .friday
+table .match1 td span p{
+    text-align: center;
+}
+
+header section .table .friday
+table .match1{
+    transition: all ease 1s;
+}
+
+header section .table .friday
+table .match1:hover{
+    background-color: #e1306e;
+    color: white;
+}
+
+
+/*saturday*/
+/*match1*/
+header section .table .saturday
+table .match1{
+    transition: all ease 1s;
+}
+
+header section .table .saturday
+table .match1:hover{
+    background-color: #e1306e;
+    color: white;
+}
+
+header section .table .saturday
+table .match1 td .club-left{
+    margin-left: 20%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match1 td .club-right{
+    margin-left: 15%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table img{
+    width: 20px;
+    display: flex;
+    align-items: center;
+}
+
+header section .table .saturday
+table .image-left{
+    margin-left: 20%;
+}
+
+header section .table .saturday
+table .image-right{
+    float: right;
+    margin-right: 10%;
+}
+
+header section .table .saturday
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+header section .table .saturday
+table .match1 td{
+    width: 14%;
+    height: 40px;
+    border-bottom: 1px solid rgb(128, 125, 125);
+}
+
+header section .table .saturday
+table .match1 td span p{
+    text-align: center;
+}
+
+header section .table .saturday
+table .match1 .image-right img{
+    height: 30px;
+}
+
+/*match2*/
+header section .table .saturday
+table .match2{
+    border-bottom: 1px solid rgb(128, 125, 125);
+    transition: all ease 1s;
+}
+
+header section .table .saturday
+table .match2:hover{
+    background-color: #e1306e;
+    color: white;
+}
+
+header section .table .saturday
+table .match2 td .club-left{
+    margin-left: 20%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match2 td .club-right{
+    margin-left: 15%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match2 td{
+    width: 14%;
+    height: 40px;
+}
+
+header section .table .saturday
+table .match2 td span p{
+    text-align: center;
+}
+
+/*match3*/
+header section .table .saturday
+table .match3{
+    border-bottom: 1px solid rgb(128, 125, 125);
+    transition: all ease 1s;
+}
+
+header section .table .saturday
+table .match3:hover{
+    background-color: #e1306e;
+    color: white;
+}
+
+header section .table .saturday
+table .match3 td .club-left{
+    margin-left: 20%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match3 td .club-right{
+    margin-left: 15%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match3 td{
+    width: 14%;
+    height: 40px;
+}
+
+header section .table .saturday
+table .match3 td span p{
+    text-align: center;
+}
+
+
+/*match4*/
+header section .table .saturday
+table .match4{
+    border-bottom: 1px solid rgb(128, 125, 125);
+    transition: all ease 1s;
+}
+
+header section .table .saturday
+table .match4:hover{
+    background-color: #e1306e;
+    color: white;
+}
+
+header section .table .saturday
+table .match4 td .club-left{
+    margin-left: 20%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match4 td .club-right{
+    margin-left: 15%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match4 td{
+    width: 14%;
+    height: 40px;
+}
+
+header section .table .saturday
+table .match4 td span p{
+    text-align: center;
+}
+
+
+/*match5*/
+header section .table .saturday
+table .match5{
+    border-bottom: 1px solid rgb(128, 125, 125);
+    transition: all ease 1s;
+}
+
+header section .table .saturday
+table .match5 td .image-left img{
+    height: 25px;
+}
+
+header section .table .saturday
+table .match5:hover{
+    background-color: #e1306e;
+    color: white;
+}
+
+header section .table .saturday
+table .match5 td .club-left{
+    margin-left: 20%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match5 td .club-right{
+    margin-left: 15%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match5 td{
+    width: 14%;
+    height: 40px;
+}
+
+header section .table .saturday
+table .match5 td span p{
+    text-align: center;
+}
+
+
+/*match6*/
+header section .table .saturday
+table .match6{
+    border-bottom: 1px solid rgb(128, 125, 125);
+    transition: all ease 1s;
+}
+
+header section .table .saturday
+table .match6:hover{
+    background-color: #e1306e;
+    color: white;
+}
+
+header section .table .saturday
+table .match6 td .club-left{
+    margin-left: 20%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match6 td .club-right{
+    margin-left: 15%;
+    font-weight: 600;
+}
+
+header section .table .saturday
+table .match6 td{
+    width: 14%;
+    height: 40px;
+}
+
+header section .table .saturday
+table .match6 td span p{
+    text-align: center;
+}
+
+
+/*sunday*/
+/*match1*/
+header section .table .sunday
+table img{
+    width: 20px;
+    display: flex;
+    align-items: center;
+}
+
+header section .table .sunday
+table .image-left{
+    margin-left: 20%;
+}
+
+header section .table .sunday
+table .image-right{
+    float: right;
+    margin-right: 10%;
+}
+
+header section .table .sunday
+table .image-right img{
+    height: 30px;
+}
+
+header section .table .sunday
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+header section .table .sunday
+table .match1{
+    border-bottom: 1px solid rgb(128, 125, 125);
+    transition: all ease 1s;
+}
+
+header section .table .sunday
+table .match1:hover{
+    background-color: #e1306e;
+    color: white;
+}
+
+header section .table .sunday
+table .match1 td .club-left{
+    margin-left: 20%;
+    font-weight: 600;
+}
+
+header section .table .sunday
+table .match1 td .club-right{
+    margin-left: 15%;
+    font-weight: 600;
+}
+
+header section .table .sunday
+table .match1 td{
+    width: 14%;
+    height: 40px;
+}
+
+header section .table .sunday
+table .match1 td span p{
+    text-align: center;
+}
+
+
+/*match2*/
+header section .table .sunday
+table .match2{
+    border-bottom: 1px solid rgb(128, 125, 125);
+    transition: all ease 1s;
+}
+
+header section .table .sunday
+table .match2:hover{
+    background-color: #e1306e;
+    color: white;
+}
+
+header section .table .sunday
+table .match2 td .club-left{
+    margin-left: 20%;
+    font-weight: 600;
+}
+
+header section .table .sunday
+table .match2 td .club-right{
+    margin-left: 15%;
+    font-weight: 600;
+}
+
+header section .table .sunday
+table .match2 td{
+    width: 14%;
+    height: 40px;
+}
+
+header section .table .sunday
+table .match2 td span p{
+    text-align: center;
+}
